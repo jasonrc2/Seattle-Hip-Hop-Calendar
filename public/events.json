@@ -1,20 +1,5 @@
 [
   {
-    "id": "soul-city-2026-12-09-the-beacon",
-    "date": "2026-12-09",
-    "title": "Soul City",
-    "venue": "The Beacon",
-    "city": "Seattle",
-    "category": "Dance / Cypher",
-    "time": "8:45 PM – 10:45 PM",
-    "age": "",
-    "price": "$7",
-    "description": "Weekly House session hosted by Orb. Open community dance session, often with a live DJ.",
-    "source": "Massive Monkees / The Beacon",
-    "url": "https://www.massivemonkees.com/the-beacon-studio",
-    "last_verified_at": "2026-12-09T01:19:24.884212Z"
-  },
-  {
     "id": "headspin-thursday-open-practice-2026-12-10-the-studio-at-2-u",
     "date": "2026-12-10",
     "title": "HeadSpin Thursday Open Practice",
@@ -27,7 +12,7 @@
     "description": "Weekly open practice session.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884071Z"
+    "last_verified_at": "2026-12-10T05:44:23.906699Z"
   },
   {
     "id": "headspin-1-on-1-all-styles-dance-battle-2026-12-12-the-octopus-bar",
@@ -42,7 +27,7 @@
     "description": "Monthly 1-on-1 all-styles dance battle.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884179Z"
+    "last_verified_at": "2026-12-10T05:44:23.906783Z"
   },
   {
     "id": "soulful-mondays-2026-12-14-washington-hall",
@@ -57,7 +42,7 @@
     "description": "Free, all-ages, all-styles weekly Hip-Hop gathering at Washington Hall.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/venue/washington-hall/",
-    "last_verified_at": "2026-12-09T01:19:24.883861Z"
+    "last_verified_at": "2026-12-10T05:44:23.906555Z"
   },
   {
     "id": "soul-city-2026-12-16-the-beacon",
@@ -72,7 +57,7 @@
     "description": "Weekly House session hosted by Orb. Open community dance session, often with a live DJ.",
     "source": "Massive Monkees / The Beacon",
     "url": "https://www.massivemonkees.com/the-beacon-studio",
-    "last_verified_at": "2026-12-09T01:19:24.884219Z"
+    "last_verified_at": "2026-12-10T05:44:23.906808Z"
   },
   {
     "id": "headspin-thursday-open-practice-2026-12-17-the-studio-at-2-u",
@@ -87,7 +72,7 @@
     "description": "Weekly open practice session.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884077Z"
+    "last_verified_at": "2026-12-10T05:44:23.906706Z"
   },
   {
     "id": "soulful-mondays-2026-12-21-washington-hall",
@@ -102,7 +87,7 @@
     "description": "Free, all-ages, all-styles weekly Hip-Hop gathering at Washington Hall.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/venue/washington-hall/",
-    "last_verified_at": "2026-12-09T01:19:24.883883Z"
+    "last_verified_at": "2026-12-10T05:44:23.906574Z"
   },
   {
     "id": "soul-city-2026-12-23-the-beacon",
@@ -117,7 +102,7 @@
     "description": "Weekly House session hosted by Orb. Open community dance session, often with a live DJ.",
     "source": "Massive Monkees / The Beacon",
     "url": "https://www.massivemonkees.com/the-beacon-studio",
-    "last_verified_at": "2026-12-09T01:19:24.884224Z"
+    "last_verified_at": "2026-12-10T05:44:23.906813Z"
   },
   {
     "id": "headspin-thursday-open-practice-2026-12-24-the-studio-at-2-u",
@@ -132,7 +117,7 @@
     "description": "Weekly open practice session.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884082Z"
+    "last_verified_at": "2026-12-10T05:44:23.906712Z"
   },
   {
     "id": "soulful-mondays-2026-12-28-washington-hall",
@@ -147,7 +132,7 @@
     "description": "Free, all-ages, all-styles weekly Hip-Hop gathering at Washington Hall.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/venue/washington-hall/",
-    "last_verified_at": "2026-12-09T01:19:24.883894Z"
+    "last_verified_at": "2026-12-10T05:44:23.906582Z"
   },
   {
     "id": "soul-city-2026-12-30-the-beacon",
@@ -162,7 +147,7 @@
     "description": "Weekly House session hosted by Orb. Open community dance session, often with a live DJ.",
     "source": "Massive Monkees / The Beacon",
     "url": "https://www.massivemonkees.com/the-beacon-studio",
-    "last_verified_at": "2026-12-09T01:19:24.884229Z"
+    "last_verified_at": "2026-12-10T05:44:23.906817Z"
   },
   {
     "id": "headspin-thursday-open-practice-2026-12-31-the-studio-at-2-u",
@@ -177,7 +162,7 @@
     "description": "Weekly open practice session.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884090Z"
+    "last_verified_at": "2026-12-10T05:44:23.906721Z"
   },
   {
     "id": "soulful-mondays-2027-01-04-washington-hall",
@@ -192,7 +177,7 @@
     "description": "Free, all-ages, all-styles weekly Hip-Hop gathering at Washington Hall.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/venue/washington-hall/",
-    "last_verified_at": "2026-12-09T01:19:24.883904Z"
+    "last_verified_at": "2026-12-10T05:44:23.906587Z"
   },
   {
     "id": "the-beat-cypher-2027-01-04-washington-hall",
@@ -207,7 +192,7 @@
     "description": "Beatmaking session followed by a beat cypher. Bring your gear and share your work.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/programs/the-beat-cypher/",
-    "last_verified_at": "2026-12-09T01:19:24.884043Z"
+    "last_verified_at": "2026-12-10T05:44:23.906670Z"
   },
   {
     "id": "soul-city-2027-01-06-the-beacon",
@@ -222,7 +207,7 @@
     "description": "Weekly House session hosted by Orb. Open community dance session, often with a live DJ.",
     "source": "Massive Monkees / The Beacon",
     "url": "https://www.massivemonkees.com/the-beacon-studio",
-    "last_verified_at": "2026-12-09T01:19:24.884235Z"
+    "last_verified_at": "2026-12-10T05:44:23.906820Z"
   },
   {
     "id": "headspin-thursday-open-practice-2027-01-07-the-studio-at-2-u",
@@ -237,7 +222,7 @@
     "description": "Weekly open practice session.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884095Z"
+    "last_verified_at": "2026-12-10T05:44:23.906725Z"
   },
   {
     "id": "headspin-1-on-1-all-styles-dance-battle-2027-01-09-the-octopus-bar",
@@ -252,7 +237,7 @@
     "description": "Monthly 1-on-1 all-styles dance battle.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884187Z"
+    "last_verified_at": "2026-12-10T05:44:23.906790Z"
   },
   {
     "id": "soulful-mondays-2027-01-11-washington-hall",
@@ -267,7 +252,7 @@
     "description": "Free, all-ages, all-styles weekly Hip-Hop gathering at Washington Hall.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/venue/washington-hall/",
-    "last_verified_at": "2026-12-09T01:19:24.883917Z"
+    "last_verified_at": "2026-12-10T05:44:23.906593Z"
   },
   {
     "id": "soul-city-2027-01-13-the-beacon",
@@ -282,7 +267,7 @@
     "description": "Weekly House session hosted by Orb. Open community dance session, often with a live DJ.",
     "source": "Massive Monkees / The Beacon",
     "url": "https://www.massivemonkees.com/the-beacon-studio",
-    "last_verified_at": "2026-12-09T01:19:24.884240Z"
+    "last_verified_at": "2026-12-10T05:44:23.906823Z"
   },
   {
     "id": "headspin-thursday-open-practice-2027-01-14-the-studio-at-2-u",
@@ -297,7 +282,7 @@
     "description": "Weekly open practice session.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884101Z"
+    "last_verified_at": "2026-12-10T05:44:23.906729Z"
   },
   {
     "id": "soulful-mondays-2027-01-18-washington-hall",
@@ -312,7 +297,7 @@
     "description": "Free, all-ages, all-styles weekly Hip-Hop gathering at Washington Hall.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/venue/washington-hall/",
-    "last_verified_at": "2026-12-09T01:19:24.883925Z"
+    "last_verified_at": "2026-12-10T05:44:23.906596Z"
   },
   {
     "id": "soul-city-2027-01-20-the-beacon",
@@ -327,7 +312,7 @@
     "description": "Weekly House session hosted by Orb. Open community dance session, often with a live DJ.",
     "source": "Massive Monkees / The Beacon",
     "url": "https://www.massivemonkees.com/the-beacon-studio",
-    "last_verified_at": "2026-12-09T01:19:24.884245Z"
+    "last_verified_at": "2026-12-10T05:44:23.906828Z"
   },
   {
     "id": "headspin-thursday-open-practice-2027-01-21-the-studio-at-2-u",
@@ -342,7 +327,7 @@
     "description": "Weekly open practice session.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884106Z"
+    "last_verified_at": "2026-12-10T05:44:23.906733Z"
   },
   {
     "id": "soulful-mondays-2027-01-25-washington-hall",
@@ -357,7 +342,7 @@
     "description": "Free, all-ages, all-styles weekly Hip-Hop gathering at Washington Hall.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/venue/washington-hall/",
-    "last_verified_at": "2026-12-09T01:19:24.883933Z"
+    "last_verified_at": "2026-12-10T05:44:23.906600Z"
   },
   {
     "id": "soul-city-2027-01-27-the-beacon",
@@ -372,7 +357,7 @@
     "description": "Weekly House session hosted by Orb. Open community dance session, often with a live DJ.",
     "source": "Massive Monkees / The Beacon",
     "url": "https://www.massivemonkees.com/the-beacon-studio",
-    "last_verified_at": "2026-12-09T01:19:24.884249Z"
+    "last_verified_at": "2026-12-10T05:44:23.906832Z"
   },
   {
     "id": "headspin-thursday-open-practice-2027-01-28-the-studio-at-2-u",
@@ -387,7 +372,7 @@
     "description": "Weekly open practice session.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884112Z"
+    "last_verified_at": "2026-12-10T05:44:23.906737Z"
   },
   {
     "id": "soulful-mondays-2027-02-01-washington-hall",
@@ -402,7 +387,7 @@
     "description": "Free, all-ages, all-styles weekly Hip-Hop gathering at Washington Hall.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/venue/washington-hall/",
-    "last_verified_at": "2026-12-09T01:19:24.883941Z"
+    "last_verified_at": "2026-12-10T05:44:23.906605Z"
   },
   {
     "id": "the-beat-cypher-2027-02-01-washington-hall",
@@ -417,7 +402,7 @@
     "description": "Beatmaking session followed by a beat cypher. Bring your gear and share your work.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/programs/the-beat-cypher/",
-    "last_verified_at": "2026-12-09T01:19:24.884049Z"
+    "last_verified_at": "2026-12-10T05:44:23.906677Z"
   },
   {
     "id": "soul-city-2027-02-03-the-beacon",
@@ -432,7 +417,7 @@
     "description": "Weekly House session hosted by Orb. Open community dance session, often with a live DJ.",
     "source": "Massive Monkees / The Beacon",
     "url": "https://www.massivemonkees.com/the-beacon-studio",
-    "last_verified_at": "2026-12-09T01:19:24.884254Z"
+    "last_verified_at": "2026-12-10T05:44:23.906835Z"
   },
   {
     "id": "headspin-thursday-open-practice-2027-02-04-the-studio-at-2-u",
@@ -447,7 +432,7 @@
     "description": "Weekly open practice session.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884117Z"
+    "last_verified_at": "2026-12-10T05:44:23.906740Z"
   },
   {
     "id": "soulful-mondays-2027-02-08-washington-hall",
@@ -462,7 +447,7 @@
     "description": "Free, all-ages, all-styles weekly Hip-Hop gathering at Washington Hall.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/venue/washington-hall/",
-    "last_verified_at": "2026-12-09T01:19:24.883949Z"
+    "last_verified_at": "2026-12-10T05:44:23.906611Z"
   },
   {
     "id": "soul-city-2027-02-10-the-beacon",
@@ -477,7 +462,7 @@
     "description": "Weekly House session hosted by Orb. Open community dance session, often with a live DJ.",
     "source": "Massive Monkees / The Beacon",
     "url": "https://www.massivemonkees.com/the-beacon-studio",
-    "last_verified_at": "2026-12-09T01:19:24.884258Z"
+    "last_verified_at": "2026-12-10T05:44:23.906838Z"
   },
   {
     "id": "headspin-thursday-open-practice-2027-02-11-the-studio-at-2-u",
@@ -492,7 +477,7 @@
     "description": "Weekly open practice session.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884122Z"
+    "last_verified_at": "2026-12-10T05:44:23.906744Z"
   },
   {
     "id": "headspin-1-on-1-all-styles-dance-battle-2027-02-13-the-octopus-bar",
@@ -507,7 +492,7 @@
     "description": "Monthly 1-on-1 all-styles dance battle.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884195Z"
+    "last_verified_at": "2026-12-10T05:44:23.906795Z"
   },
   {
     "id": "soulful-mondays-2027-02-15-washington-hall",
@@ -522,7 +507,7 @@
     "description": "Free, all-ages, all-styles weekly Hip-Hop gathering at Washington Hall.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/venue/washington-hall/",
-    "last_verified_at": "2026-12-09T01:19:24.883974Z"
+    "last_verified_at": "2026-12-10T05:44:23.906617Z"
   },
   {
     "id": "soul-city-2027-02-17-the-beacon",
@@ -537,7 +522,7 @@
     "description": "Weekly House session hosted by Orb. Open community dance session, often with a live DJ.",
     "source": "Massive Monkees / The Beacon",
     "url": "https://www.massivemonkees.com/the-beacon-studio",
-    "last_verified_at": "2026-12-09T01:19:24.884263Z"
+    "last_verified_at": "2026-12-10T05:44:23.906841Z"
   },
   {
     "id": "headspin-thursday-open-practice-2027-02-18-the-studio-at-2-u",
@@ -552,7 +537,7 @@
     "description": "Weekly open practice session.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884128Z"
+    "last_verified_at": "2026-12-10T05:44:23.906748Z"
   },
   {
     "id": "soulful-mondays-2027-02-22-washington-hall",
@@ -567,7 +552,7 @@
     "description": "Free, all-ages, all-styles weekly Hip-Hop gathering at Washington Hall.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/venue/washington-hall/",
-    "last_verified_at": "2026-12-09T01:19:24.883983Z"
+    "last_verified_at": "2026-12-10T05:44:23.906622Z"
   },
   {
     "id": "soul-city-2027-02-24-the-beacon",
@@ -582,7 +567,7 @@
     "description": "Weekly House session hosted by Orb. Open community dance session, often with a live DJ.",
     "source": "Massive Monkees / The Beacon",
     "url": "https://www.massivemonkees.com/the-beacon-studio",
-    "last_verified_at": "2026-12-09T01:19:24.884269Z"
+    "last_verified_at": "2026-12-10T05:44:23.906845Z"
   },
   {
     "id": "headspin-thursday-open-practice-2027-02-25-the-studio-at-2-u",
@@ -597,7 +582,7 @@
     "description": "Weekly open practice session.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884133Z"
+    "last_verified_at": "2026-12-10T05:44:23.906752Z"
   },
   {
     "id": "soulful-mondays-2027-03-01-washington-hall",
@@ -612,7 +597,7 @@
     "description": "Free, all-ages, all-styles weekly Hip-Hop gathering at Washington Hall.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/venue/washington-hall/",
-    "last_verified_at": "2026-12-09T01:19:24.883991Z"
+    "last_verified_at": "2026-12-10T05:44:23.906628Z"
   },
   {
     "id": "the-beat-cypher-2027-03-01-washington-hall",
@@ -627,7 +612,7 @@
     "description": "Beatmaking session followed by a beat cypher. Bring your gear and share your work.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/programs/the-beat-cypher/",
-    "last_verified_at": "2026-12-09T01:19:24.884055Z"
+    "last_verified_at": "2026-12-10T05:44:23.906683Z"
   },
   {
     "id": "soul-city-2027-03-03-the-beacon",
@@ -642,7 +627,7 @@
     "description": "Weekly House session hosted by Orb. Open community dance session, often with a live DJ.",
     "source": "Massive Monkees / The Beacon",
     "url": "https://www.massivemonkees.com/the-beacon-studio",
-    "last_verified_at": "2026-12-09T01:19:24.884274Z"
+    "last_verified_at": "2026-12-10T05:44:23.906850Z"
   },
   {
     "id": "headspin-thursday-open-practice-2027-03-04-the-studio-at-2-u",
@@ -657,7 +642,7 @@
     "description": "Weekly open practice session.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884138Z"
+    "last_verified_at": "2026-12-10T05:44:23.906756Z"
   },
   {
     "id": "soulful-mondays-2027-03-08-washington-hall",
@@ -672,7 +657,7 @@
     "description": "Free, all-ages, all-styles weekly Hip-Hop gathering at Washington Hall.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/venue/washington-hall/",
-    "last_verified_at": "2026-12-09T01:19:24.883999Z"
+    "last_verified_at": "2026-12-10T05:44:23.906633Z"
   },
   {
     "id": "soul-city-2027-03-10-the-beacon",
@@ -687,7 +672,7 @@
     "description": "Weekly House session hosted by Orb. Open community dance session, often with a live DJ.",
     "source": "Massive Monkees / The Beacon",
     "url": "https://www.massivemonkees.com/the-beacon-studio",
-    "last_verified_at": "2026-12-09T01:19:24.884278Z"
+    "last_verified_at": "2026-12-10T05:44:23.906853Z"
   },
   {
     "id": "headspin-thursday-open-practice-2027-03-11-the-studio-at-2-u",
@@ -702,7 +687,7 @@
     "description": "Weekly open practice session.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884148Z"
+    "last_verified_at": "2026-12-10T05:44:23.906761Z"
   },
   {
     "id": "headspin-1-on-1-all-styles-dance-battle-2027-03-13-the-octopus-bar",
@@ -717,7 +702,7 @@
     "description": "Monthly 1-on-1 all-styles dance battle.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884202Z"
+    "last_verified_at": "2026-12-10T05:44:23.906800Z"
   },
   {
     "id": "soulful-mondays-2027-03-15-washington-hall",
@@ -732,7 +717,7 @@
     "description": "Free, all-ages, all-styles weekly Hip-Hop gathering at Washington Hall.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/venue/washington-hall/",
-    "last_verified_at": "2026-12-09T01:19:24.884013Z"
+    "last_verified_at": "2026-12-10T05:44:23.906640Z"
   },
   {
     "id": "soul-city-2027-03-17-the-beacon",
@@ -747,7 +732,7 @@
     "description": "Weekly House session hosted by Orb. Open community dance session, often with a live DJ.",
     "source": "Massive Monkees / The Beacon",
     "url": "https://www.massivemonkees.com/the-beacon-studio",
-    "last_verified_at": "2026-12-09T01:19:24.884283Z"
+    "last_verified_at": "2026-12-10T05:44:23.906856Z"
   },
   {
     "id": "headspin-thursday-open-practice-2027-03-18-the-studio-at-2-u",
@@ -762,7 +747,7 @@
     "description": "Weekly open practice session.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884154Z"
+    "last_verified_at": "2026-12-10T05:44:23.906765Z"
   },
   {
     "id": "soulful-mondays-2027-03-22-washington-hall",
@@ -777,7 +762,7 @@
     "description": "Free, all-ages, all-styles weekly Hip-Hop gathering at Washington Hall.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/venue/washington-hall/",
-    "last_verified_at": "2026-12-09T01:19:24.884019Z"
+    "last_verified_at": "2026-12-10T05:44:23.906645Z"
   },
   {
     "id": "soul-city-2027-03-24-the-beacon",
@@ -792,7 +777,7 @@
     "description": "Weekly House session hosted by Orb. Open community dance session, often with a live DJ.",
     "source": "Massive Monkees / The Beacon",
     "url": "https://www.massivemonkees.com/the-beacon-studio",
-    "last_verified_at": "2026-12-09T01:19:24.884288Z"
+    "last_verified_at": "2026-12-10T05:44:23.906861Z"
   },
   {
     "id": "headspin-thursday-open-practice-2027-03-25-the-studio-at-2-u",
@@ -807,7 +792,7 @@
     "description": "Weekly open practice session.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884159Z"
+    "last_verified_at": "2026-12-10T05:44:23.906769Z"
   },
   {
     "id": "soulful-mondays-2027-03-29-washington-hall",
@@ -822,7 +807,7 @@
     "description": "Free, all-ages, all-styles weekly Hip-Hop gathering at Washington Hall.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/venue/washington-hall/",
-    "last_verified_at": "2026-12-09T01:19:24.884024Z"
+    "last_verified_at": "2026-12-10T05:44:23.906651Z"
   },
   {
     "id": "soul-city-2027-03-31-the-beacon",
@@ -837,7 +822,7 @@
     "description": "Weekly House session hosted by Orb. Open community dance session, often with a live DJ.",
     "source": "Massive Monkees / The Beacon",
     "url": "https://www.massivemonkees.com/the-beacon-studio",
-    "last_verified_at": "2026-12-09T01:19:24.884292Z"
+    "last_verified_at": "2026-12-10T05:44:23.906864Z"
   },
   {
     "id": "headspin-thursday-open-practice-2027-04-01-the-studio-at-2-u",
@@ -852,7 +837,7 @@
     "description": "Weekly open practice session.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884164Z"
+    "last_verified_at": "2026-12-10T05:44:23.906772Z"
   },
   {
     "id": "soulful-mondays-2027-04-05-washington-hall",
@@ -867,7 +852,7 @@
     "description": "Free, all-ages, all-styles weekly Hip-Hop gathering at Washington Hall.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/venue/washington-hall/",
-    "last_verified_at": "2026-12-09T01:19:24.884031Z"
+    "last_verified_at": "2026-12-10T05:44:23.906657Z"
   },
   {
     "id": "the-beat-cypher-2027-04-05-washington-hall",
@@ -882,7 +867,7 @@
     "description": "Beatmaking session followed by a beat cypher. Bring your gear and share your work.",
     "source": "206 Zulu",
     "url": "https://www.206zulu.org/programs/the-beat-cypher/",
-    "last_verified_at": "2026-12-09T01:19:24.884060Z"
+    "last_verified_at": "2026-12-10T05:44:23.906689Z"
   },
   {
     "id": "soul-city-2027-04-07-the-beacon",
@@ -897,7 +882,7 @@
     "description": "Weekly House session hosted by Orb. Open community dance session, often with a live DJ.",
     "source": "Massive Monkees / The Beacon",
     "url": "https://www.massivemonkees.com/the-beacon-studio",
-    "last_verified_at": "2026-12-09T01:19:24.884299Z"
+    "last_verified_at": "2026-12-10T05:44:23.906868Z"
   },
   {
     "id": "headspin-thursday-open-practice-2027-04-08-the-studio-at-2-u",
@@ -912,6 +897,6 @@
     "description": "Weekly open practice session.",
     "source": "HeadSpin Productions",
     "url": "https://headspinproductions.org/events",
-    "last_verified_at": "2026-12-09T01:19:24.884169Z"
+    "last_verified_at": "2026-12-10T05:44:23.906776Z"
   }
 ]
